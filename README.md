@@ -186,7 +186,7 @@ docker run -p 8000:8000 -e GOOGLE_API_KEY=your_key deepdefend
 - **Transformers**: Hugging Face Transformers 4.36.2
 
 ### ML Models
-- **Video Detection**: [rushild25/DeepDefend](https://huggingface.co/rushild25/DeepDefend)
+- **Video Detection**: [ayush121/DeepDefend](https://huggingface.co/ayushtilekar121/DeepDefend)
 - **Audio Detection**: [mo-thecreator/Deepfake-audio-detection](https://huggingface.co/mo-thecreator/Deepfake-audio-detection)
 - **LLM Fusion**: Google Gemini 2.5 Flash
 
